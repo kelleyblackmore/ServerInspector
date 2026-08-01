@@ -62,7 +62,7 @@ jobs:
 
       # Scan with Docker Scout
       - name: Docker Scout CVE scan
-        uses: docker/scout-action@v1
+        uses: docker/scout-action@v1.23.1
         if: github.event_name == 'pull_request'
         with:
           command: cves
